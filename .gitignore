@@ -1,0 +1,4 @@
+myenv/
+endToendmlproject.egg-info/
+logs/
+catboost_info/

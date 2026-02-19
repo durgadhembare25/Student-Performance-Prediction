@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Student Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="main-container">
+        <h1>Welcome to Student Performance Tool</h1>
+        <p class="subtitle">This project helps predict how a student will score in Mathematics based on their profile.
+        </p>
+
+        <div style="margin: 20px 0; line-height: 1.6; color: #444;">
+            <h3>What this tool does:</h3>
+            <ul>
+                <li>Analyzes student demographics (Gender, Ethnicity)</li>
+                <li>Considers parental education level</li>
+                <li>Uses Reading and Writing scores to predict Math results</li>
+                <li>Powered by Machine Learning models</li>
+            </ul>
+        </div>
+
+        <a href="/predict" style="text-decoration: none;">
+            <button class="btn-submit">Click here to start Prediction</button>
+        </a>
+
+        <p style="text-align: center; margin-top: 30px; font-size: 0.8rem; color: #888;">
+            Final Internship Project - Edunet Foundation
+        </p>
+    </div>
+</body>
+
+</html>
